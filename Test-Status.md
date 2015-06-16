@@ -1,3 +1,7 @@
+## Version
+* MySQL 5.7.7
+* TokuDB master (pre 7.5.8)
+
 ## MTR tokudb debug build
 * funcs.innodb.out:Completed: All 309 tests were successful.
 * funcs.tokudb.out:Completed: Failed 2/309 tests, 99.35% were successful.
