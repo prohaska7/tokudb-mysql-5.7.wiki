@@ -15,7 +15,7 @@
 * tokudb.bugs.out:Completed: Failed 40/108 tests, 62.96% were successful.
 * tokudb.out:Completed: Failed 93/234 tests, 60.26% were successful.
 
-Test failure causes
+## Test failure causes
 * No clustering key patch
 * No row format patch
 * Explain output difference from 5.6
