@@ -1,6 +1,6 @@
 ## Version
-* MySQL 5.7.8 RC
-* tokudb-engine my578
+* mysql-server mysql-5.7.8
+* tokudb-engine my578p
 * tokudb-percona-server-5.6 master
 * tokudb-mysql-5.7 master
 * ft-index master
